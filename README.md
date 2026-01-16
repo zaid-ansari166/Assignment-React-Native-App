@@ -115,12 +115,6 @@ npm start
 
 ## Usage
 
-### Login Credentials
-
-Use these test credentials to login:
-- **Email**: rydeu@email10p.org
-- **Password**: 123456
-
 ### Features Guide
 
 1. **Login**
